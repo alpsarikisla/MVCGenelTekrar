@@ -1,0 +1,40 @@
+﻿@using MVCGenelTekrar.Models
+@model Kategoriler
+@{
+    ViewBag.Title = "Düzenle";
+    Layout = "~/Areas/YoneticiPanel/Views/Shared/YoneticiLayout.cshtml";
+}
+
+<div class="card mt-3">
+    <div class="card-header">
+        <h4>Kategori Düzenle</h4>
+    </div>
+    <div class="card-body">
+        @using (Html.BeginForm())
+        {
+            
+            if (ViewBag.durum != null)
+            {
+                if (ViewBag.durum == true)
+                {
+                    <div class="alert alert-success">Kategori Düzenleme Başarılı</div>
+                }
+                else
+                {
+                    <div class="alert alert-danger">Kategori Düzenleme Başarısız</div>
+                }
+            }
+            <div class="mt-2">
+                <label>Kategori Adı</label>
+                @Html.EditorFor(model => model.Isim, new { htmlAttributes = new { @class = "form-control" } })
+            </div>
+            <div class="mt-2">
+                <label>Aktif Kategori</label>
+                @Html.EditorFor(model => model.Durum)
+            </div>
+            <div class="mt-2">
+                <button type="submit" class="btn btn-primary">Kategori Düzenle</button>
+            </div>
+        }
+    </div>
+</div>

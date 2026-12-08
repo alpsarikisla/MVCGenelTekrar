@@ -1,0 +1,78 @@
+﻿@using MVCGenelTekrar.Models
+@model Kitaplar
+@{
+    ViewBag.Title = "Ekle";
+    Layout = "~/Areas/YoneticiPanel/Views/Shared/YoneticiLayout.cshtml";
+}
+
+<div class="card mt-3">
+    <div class="card-header">
+        <h4>Kitap Ekle</h4>
+    </div>
+    <div class="card-body">
+        @if (ViewBag.durum != null)
+        {
+            if (ViewBag.durum == true)
+            {
+                <div class="alert alert-success">Kitap Ekleme Başarılı</div>
+            }
+            else
+            {
+                <div class="alert alert-danger">Kitap Ekleme Başarısız</div>
+            }
+        }
+        @using (Html.BeginForm("Ekle", "Kitap", FormMethod.Post, new { enctype = "multipart/form-data" }))
+        {
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="mt-3">
+                        <label>Kategori</label>
+                        @Html.DropDownList("KategoriID", null, htmlAttributes: new { @class = "form-select" })
+                        @* Controllerdaki ViewBag.KategoriID ile  DropDownList("KategoriID" aynı olmak zorunda *@
+                    </div>
+                    <div class="mt-3">
+                        <label>Yayınevi</label>
+                        @Html.DropDownList("YayineviID", null, htmlAttributes: new { @class = "form-select" })
+                    </div>
+                    <div class="mt-3">
+                        <label>Kitap Yazarı</label>
+                        @Html.DropDownList("YazarID", null, htmlAttributes: new { @class = "form-select" })
+                    </div>
+                    <div class="mt-3">
+                        <label>Sayfa Sayısı</label>
+                        @Html.EditorFor(model => model.SayfaSayisi, new { htmlAttributes = new { @class = "form-control" } })
+                    </div>
+                    <div class="mt-3">
+                        <label>Fiyat</label>
+                        @Html.EditorFor(model => model.Fiyat, new { htmlAttributes = new { @class = "form-control" } })
+                    </div>
+                    <div class="mt-3">
+                        <label>İndirimli Fiyat</label>
+                        @Html.EditorFor(model => model.IndirimliFiyat, new { htmlAttributes = new { @class = "form-control" } })
+                    </div>
+                    <div class="mt-3">
+                        <label>Stok Adet</label>
+                        @Html.EditorFor(model => model.StokAdet, new { htmlAttributes = new { @class = "form-control" } })
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="mt-3">
+                        <label>Açıklama</label>
+                        @Html.TextAreaFor(model => model.Aciklama,new {@class="form-control", rows=10})
+                    </div>
+                    <div class="mt-3">
+                        <label>Kitap resmi</label><small class="text-danger">(jpg, jpeg, png) kabul edilir</small>
+                        <input type="file" class="form-control" name="kitapResmi" />
+                    </div>
+                    <div class="mt-3">
+                        <label>Kitap Satışta mı?</label>
+                        @Html.EditorFor(model=> model.Durum)
+                    </div>
+                    <div class="mt-3">
+                        <button type="submit" class="btn btn-primary">Kitap Ekle</button>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>

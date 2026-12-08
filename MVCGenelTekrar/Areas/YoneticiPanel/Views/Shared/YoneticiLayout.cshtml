@@ -1,0 +1,107 @@
+﻿@using MVCGenelTekrar.Models
+
+<!DOCTYPE html>
+@{
+    string kullanici = "";
+    if (Session["yonetici"] != null)
+    {
+        Yoneticiler yon = (Yoneticiler)Session["yonetici"];
+        kullanici = yon.Isim + " " + yon.Soyisim;
+    }
+    else
+    {
+        Context.Response.Redirect(Url.Action("GirisYap", "Yonetici"));
+    }
+}
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link href="~/Content/bootstrap.min.css" rel="stylesheet" />
+    <link href="~/Content/dashboard.css" rel="stylesheet" />
+    <style>
+        .bgMor1 {
+            background-color: #800080;
+        }
+
+        .bgMor2 {
+            background-color: #2A0048;
+        }
+
+        .bgMor3 {
+            background-color: #ebd5fa;
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar navbar-dark sticky-top bgMor1 flex-md-nowrap p-0 shadow">
+        <a class="navbar-brand col-md-3 col-lg-2 me-0 px-3 bgMor2" href="@Url.Action("Index", "Anasayfa")">MVC Genel Tekrar</a>
+        <ul class="navbar-nav flex-row">
+            <li class="nav-item">
+                <a href="#" class="nav-link px-3">@kullanici</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link px-3" href="@Url.Action("CikisYap","Yonetici")">Çıkış Yap</a>
+            </li>
+        </ul>
+    </header>
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Aşağısı soldaki menü alanı -->
+            <nav id="sidebarMenu" class="col-md-3 col-lg-2 d-md-block bgMor3 sidebar collapse">
+                <div class="position-sticky pt-3">
+                    <ul class="nav flex-column">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="@Url.Action("Index","Anasayfa")">
+                                Anasayfa
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="@Url.Action("Listele","Kategori")">
+                                Kategori Listesi
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="@Url.Action("Ekle","Kategori")">
+                                Kategori Ekle
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="@Url.Action("Ekle","Yazar")">
+                                Yazar Ekle
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="@Url.Action("Listele","Yazar")">
+                                Yazar Listele
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="@Url.Action("Ekle","YayinEvi")">
+                                Yayınevi Ekle
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="@Url.Action("Ekle","Kitap")">
+                                Kitap Ekle
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="@Url.Action("Listele","Kitap")">
+                                Kitap Listesi
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+
+            <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4">
+                @RenderBody()
+            </main>
+        </div>
+    </div>
+
+    <script src="~/Scripts/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+﻿@using MVCGenelTekrar.Models
+@model List<Kategoriler>
+@{
+    ViewBag.Title = "Listele";
+    Layout = "~/Areas/YoneticiPanel/Views/Shared/YoneticiLayout.cshtml";
+}
+
+<div class="card mt-3">
+    <div class="card-header">
+        <h4>Kategoriler</h4>
+    </div>
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Isim</th>
+                <th>Durum</th>
+                <th>Seçenekler</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (Kategoriler item in Model)
+            {
+                <tr>
+                    <td>@item.ID</td>
+                    <td>@item.Isim</td>
+                    <td>
+                        @if (item.Durum)
+                        {
+                            <span class="badge rounded-pill bg-success">Aktif Kategori</span>
+                        }
+                        else
+                        {
+                            <span class="badge rounded-pill bg-secondary">Pasif Kategori</span>
+                        }
+                    </td>
+                    <td>
+                        <a href="@Url.Action("Duzenle", "Kategori", new {id = item.ID})" class="btn btn-primary btn-sm">Düzenle</a>
+                        <a href="@Url.Action("Sil","Kategori", new {id = item.ID})" class="btn btn-danger btn-sm">Sil</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+</div>
+

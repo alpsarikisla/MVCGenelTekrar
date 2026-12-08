@@ -1,0 +1,48 @@
+﻿@model MVCGenelTekrar.Areas.YoneticiPanel.Data.YoneticiGirisVeriTasiyicisi
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>GirisYap</title>
+    <link href="~/Content/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="container mt-5" >
+        <div class="row shadow">
+            <div class="col-md-6 p-5">
+                <h1>Yönetici Giriş</h1>
+                <label>Hesabınıza Giriş Yapmal için Lütfen Bilgileri Doldurunuz</label>
+                <div style="height:60px"></div>
+                @if (ViewBag.mesaj != null)
+                {
+                    <div class="alert alert-danger"> <strong>Hata!!!</strong>  @ViewBag.mesaj</div>
+                }
+                @using (Html.BeginForm())
+                {
+                    <div class="mt-3">
+                        <label>Mail adresiniz</label>
+                        @Html.EditorFor(model => model.Mail, new { htmlAttributes = new { @class = "form-control" } })
+                        @Html.ValidationMessageFor(model=> model.Mail ,"", new { @class = "text-danger "})
+                    </div>
+                    <div class="mt-3">
+                        <label>Şifreniz</label>
+                        @Html.EditorFor(model => model.Sifre, new { htmlAttributes = new { @class = "form-control" } })
+                        @Html.ValidationMessageFor(model => model.Sifre, "", new { @class = "text-danger " })
+                    </div>
+                    <div class="mt-3">
+                        <button type="submit" class="btn btn-success">Panel'e Giriş Yap</button>
+                    </div>
+                }
+            </div>
+            <div class="col-md-6">
+                <img src="~/SayfaResimleri/YoneticiGirisResim.jpg" class="img-fluid" />
+            </div>
+        </div>
+    </div>
+</body>
+</html>

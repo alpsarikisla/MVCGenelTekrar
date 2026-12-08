@@ -1,0 +1,83 @@
+﻿
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Areas/YoneticiPanel/Views/Shared/YoneticiLayout.cshtml";
+}
+
+<div class="mt-3">
+    <div class="row">
+        <h3>Merhaba Yönetim Paneline Hoş Geldiniz</h3>
+        <small>Kayıtlı Veri Özeti Aşağıdadır</small>
+        <hr />
+    </div>
+    <div class="row">
+        <div class="col-md-3">
+            <div class="card">
+                <div class="card-body p-4" style="background-color: #00C292; color:white">
+                    <label>Kategori = @ViewBag.kategoriSayi Adet</label>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card">
+                <div class="card-body p-4" style="background-color: #AB8CE4; color: white">
+                    <label>Yazar = @ViewBag.yazarSayi Adet</label>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card">
+                <div class="card-body p-4" style="background-color: #FB9678; color: white ">
+                    <label>Kitap = @ViewBag.kitapSayi Adet</label>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="mt-3">
+    <div class="card">
+        <div class="card-header">
+            <h4>Son Eklenen 10 Kitap</h4>
+        </div>
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>Resim</th>
+                    <th>Kategori</th>
+                    <th>Yazar</th>
+                    <th>Yayınevi</th>
+                    <th>Sayfa Sayısı</th>
+                    <th>Fiyat</th>
+                    <th>İndirimli Fiyat</th>
+                    <th>Stok Adet</th>
+                    <th>Durum</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (MVCGenelTekrar.Models.Kitaplar kitap in ViewBag.son10Kitap)
+                {
+                    <tr>
+                        <td><img src="~/IcerikResimleri/@kitap.KitapResmi" style="width:60px" /></td>
+                        <td>@kitap.Kategoriler.Isim</td>
+                        <td>@kitap.Yazarlar.Isim @kitap.Yazarlar.Soyisim</td>
+                        <td>@kitap.YayinEvleri.Isim</td>
+                        <td>@kitap.SayfaSayisi</td>
+                        <td>@kitap.Fiyat ₺</td>
+                        <td>@kitap.IndirimliFiyat ₺</td>
+                        <td>@kitap.StokAdet</td>
+                        <td>
+                            @if (kitap.Durum == true)
+                            {
+                                <label class="badge rounded-pill bg-success">Aktif</label>
+                            }
+                            else
+                            {
+                                <label class="badge rounded-pill bg-secondary">Satış Dışı</label>
+                            }
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

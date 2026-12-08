@@ -1,0 +1,40 @@
+﻿@model MVCGenelTekrar.Models.YayinEvleri
+@{
+    ViewBag.Title = "Ekle";
+    Layout = "~/Areas/YoneticiPanel/Views/Shared/YoneticiLayout.cshtml";
+}
+
+<div class="card mt-3">
+    <div class="card-header">
+        <h4>Yayınevi Ekle</h4>
+    </div>
+    <div class="card-body">
+        @using (Html.BeginForm("Ekle", "YayinEvi", FormMethod.Post, new { enctype = "multipart/form-data" }))
+        {
+            if (ViewBag.durum != null)
+            {
+                if (ViewBag.durum == false)
+                {
+                    <div class="alert alert-danger">@ViewBag.mesaj</div>
+                }
+                else
+                {
+                    <div class="alert alert-success">Yayınevi Ekleme Başarılı</div>
+                }
+            }
+            <div class="mt-2">
+                <label>Yayın evi adı</label>
+                @Html.EditorFor(model => model.Isim, new { htmlAttributes = new { @class = "form-control" } })
+            </div>
+            <div class="mt-2">
+                <label>Yayın Evi Logo</label><small class="text-danger">(jpg, jpeg, png) kabul edilir</small>
+                <input type="file" class="form-control" name="EklenecekResim" />
+            </div>
+            <div class="mt-2">
+                <button type="submit" class="btn btn-primary">Yayınevi Ekle</button>
+            </div>
+        }
+
+    </div>
+</div>
+

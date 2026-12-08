@@ -1,0 +1,41 @@
+﻿@using MVCGenelTekrar.Models
+@model Yazarlar
+@{
+    ViewBag.Title = "Ekle";
+    Layout = "~/Areas/YoneticiPanel/Views/Shared/YoneticiLayout.cshtml";
+}
+
+<div class="card mt-3">
+    <div class="card-header">
+        <h4>Yazar Düzenle</h4>
+    </div>
+    <div class="card-body">
+        @using (Html.BeginForm())
+        {
+            @Html.HiddenFor(model=> model.ID)
+            if (ViewBag.durum != null)
+            {
+                if (ViewBag.durum == true)
+                {
+                    <div class="alert alert-success">Yazar Düzenleme Başarılı</div>
+                }
+                else
+                {
+                    <div class="alert alert-danger">Yazar Düzenleme Başarısız</div>
+                }
+            }
+
+            <div class="mt-2">
+                <label>Yazar Adı</label>
+                @Html.EditorFor(model => model.Isim, new { htmlAttributes = new { @class = "form-control" } })
+            </div>
+            <div class="mt-2">
+                <label>Yazar Soyadı</label>
+                @Html.EditorFor(model => model.Soyisim, new { htmlAttributes = new { @class = "form-control" } })
+            </div>
+            <div class="mt-2">
+                <button type="submit" class="btn btn-success">Yazar Düzenle</button>
+            </div>
+        }
+    </div>
+</div>

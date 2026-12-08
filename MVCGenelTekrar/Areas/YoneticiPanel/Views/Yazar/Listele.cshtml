@@ -1,0 +1,37 @@
+﻿@using MVCGenelTekrar.Models
+@model List<Yazarlar>
+@{
+    ViewBag.Title = "Listele";
+    Layout = "~/Areas/YoneticiPanel/Views/Shared/YoneticiLayout.cshtml";
+}
+
+<div class="card mt-3">
+    <div class="card-header">
+        <h4>Yazar Listesi</h4>
+    </div>
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Isim</th>
+                <th>Soyisim</th>
+                <th>Seçenekler</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (Yazarlar item in Model)
+            {
+                <tr>
+                    <td>@item.ID</td>
+                    <td>@item.Isim</td>
+                    <td>@item.Soyisim</td>
+                    <td>
+                        <a href="@Url.Action("Duzenle","Yazar", new {id = item.ID})" class="btn btn-sm btn-primary">Düzenle</a>
+                        <a href="@Url.Action("Sil","Yazar", new {id = item.ID})" class="btn btn-sm btn-danger">Sil</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+

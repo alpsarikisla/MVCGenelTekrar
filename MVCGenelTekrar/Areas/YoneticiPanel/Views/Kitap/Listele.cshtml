@@ -1,0 +1,67 @@
+﻿@using MVCGenelTekrar.Models
+@model List<Kitaplar>
+
+@{
+    ViewBag.Title = "Listele";
+    Layout = "~/Areas/YoneticiPanel/Views/Shared/YoneticiLayout.cshtml";
+}
+
+<div class="card mt-3">
+    <div class="card-header">
+        <h4>Kitap Listesi</h4>
+    </div>
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Resim</th>
+                <th>ID</th>
+                <th>Kategori</th>
+                <th>Yazar</th>
+                <th>Yayınevi</th>
+                <th>Sayfa Sayısı</th>
+                <th>Fiyat</th>
+                <th>İndirimli Fiyat</th>
+                <th>Stok Adet</th>
+                <th>Ekleme Tarihi</th>
+                <th>Durum</th>
+                <th>Seçenekler</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (Kitaplar kitap in Model)
+            {
+                <tr>
+                    <td><img src="~/IcerikResimleri/@kitap.KitapResmi" style="width:60px" /></td>
+                    <td>@kitap.ID</td>
+                    <td>@kitap.Kategoriler.Isim</td>
+                    <td>@kitap.Yazarlar.Isim @kitap.Yazarlar.Soyisim</td>
+                    <td>@kitap.YayinEvleri.Isim</td>
+                    <td>@kitap.SayfaSayisi</td>
+                    <td>@kitap.Fiyat ₺</td>
+                    <td>@kitap.IndirimliFiyat ₺</td>
+                    <td>@kitap.StokAdet</td>
+                    <td>
+                        @Convert.ToDateTime(kitap.EklemeTarihi).ToShortDateString()
+                    </td>
+                    <td>
+                        @if (kitap.Durum == true)
+                        {
+                            <label class="badge rounded-pill bg-success">Aktif</label>
+                        }
+                        else
+                        {
+                            <label class="badge rounded-pill bg-secondary">Satış Dışı</label>
+                        }
+                    </td>
+                    <td>
+                        <a href="@Url.Action("Duzenle", "Kitap", new {id = kitap.ID})" class="btn btn-sm btn-primary">Düzenle</a>
+                        <a href="@Url.Action("Sil", "Kitap", new {id=kitap.ID})" class="btn btn-sm btn-danger">
+                            Sil
+                        </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
