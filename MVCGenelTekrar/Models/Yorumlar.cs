@@ -19,7 +19,7 @@ namespace MVCGenelTekrar.Models
         public Nullable<int> MusteriID { get; set; }
         public string Icerik { get; set; }
         public Nullable<System.DateTime> Tarih { get; set; }
-        public Nullable<bool> OnayDurum { get; set; }
+        public bool OnayDurum { get; set; }
     
         public virtual Kitaplar Kitaplar { get; set; }
         public virtual Musteriler Musteriler { get; set; }

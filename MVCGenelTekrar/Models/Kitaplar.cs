@@ -32,6 +32,8 @@ namespace MVCGenelTekrar.Models
         public Nullable<int> StokAdet { get; set; }
         public string KitapResmi { get; set; }
         public bool Durum { get; set; }
+        public string KitapAdi { get; set; }
+        public bool OneCikar { get; set; }
     
         public virtual Kategoriler Kategoriler { get; set; }
         public virtual YayinEvleri YayinEvleri { get; set; }

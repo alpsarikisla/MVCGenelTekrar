@@ -13,6 +13,8 @@
     <EntitySetMapping Name="Kitaplar">
       <EntityTypeMapping TypeName="HogwardsTicaretDBModel.Kitaplar">
         <MappingFragment StoreEntitySet="Kitaplar">
+          <ScalarProperty Name="OneCikar" ColumnName="OneCikar" />
+          <ScalarProperty Name="KitapAdi" ColumnName="KitapAdi" />
           <ScalarProperty Name="ID" ColumnName="ID" />
           <ScalarProperty Name="KategoriID" ColumnName="KategoriID" />
           <ScalarProperty Name="YazarID" ColumnName="YazarID" />

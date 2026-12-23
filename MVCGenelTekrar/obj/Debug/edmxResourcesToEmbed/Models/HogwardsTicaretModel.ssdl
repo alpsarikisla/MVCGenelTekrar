@@ -6,7 +6,7 @@
     </Key>
     <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
     <Property Name="Isim" Type="nvarchar" MaxLength="50" />
-    <Property Name="Durum" Type="bit" />
+    <Property Name="Durum" Type="bit" Nullable="false" />
   </EntityType>
   <EntityType Name="Kitaplar">
     <Key>
@@ -23,7 +23,9 @@
     <Property Name="IndirimliFiyat" Type="decimal" Precision="18" Scale="2" />
     <Property Name="StokAdet" Type="int" />
     <Property Name="KitapResmi" Type="nvarchar" MaxLength="50" />
-    <Property Name="Durum" Type="bit" />
+    <Property Name="Durum" Type="bit" Nullable="false" />
+    <Property Name="KitapAdi" Type="nvarchar" MaxLength="50" />
+    <Property Name="OneCikar" Type="bit" Nullable="false" />
   </EntityType>
   <EntityType Name="Musteriler">
     <Key>
@@ -74,7 +76,7 @@
     <Property Name="MusteriID" Type="int" />
     <Property Name="Icerik" Type="nvarchar" MaxLength="2000" />
     <Property Name="Tarih" Type="date" />
-    <Property Name="OnayDurum" Type="bit" />
+    <Property Name="OnayDurum" Type="bit" Nullable="false" />
   </EntityType>
   <Association Name="FK__Kitaplar__Katego__52593CB8">
     <End Role="Kategoriler" Type="Self.Kategoriler" Multiplicity="0..1" />

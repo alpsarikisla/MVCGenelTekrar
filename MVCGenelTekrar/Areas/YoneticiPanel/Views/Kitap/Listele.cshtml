@@ -15,6 +15,7 @@
             <tr>
                 <th>Resim</th>
                 <th>ID</th>
+                <td>Kitap Adı</td>
                 <th>Kategori</th>
                 <th>Yazar</th>
                 <th>Yayınevi</th>
@@ -24,6 +25,7 @@
                 <th>Stok Adet</th>
                 <th>Ekleme Tarihi</th>
                 <th>Durum</th>
+                <th>Öne Çıkarma</th>
                 <th>Seçenekler</th>
             </tr>
         </thead>
@@ -33,6 +35,7 @@
                 <tr>
                     <td><img src="~/IcerikResimleri/@kitap.KitapResmi" style="width:60px" /></td>
                     <td>@kitap.ID</td>
+                    <td>@kitap.KitapAdi</td>
                     <td>@kitap.Kategoriler.Isim</td>
                     <td>@kitap.Yazarlar.Isim @kitap.Yazarlar.Soyisim</td>
                     <td>@kitap.YayinEvleri.Isim</td>
@@ -52,6 +55,13 @@
                         {
                             <label class="badge rounded-pill bg-secondary">Satış Dışı</label>
                         }
+                    </td>
+                    <td>
+                        @if (kitap.OneCikar == true)
+                        {
+                            <label class="badge rounded-pill bg-warning">Öne Çıkarılmış</label>
+                        }
+                       
                     </td>
                     <td>
                         <a href="@Url.Action("Duzenle", "Kitap", new {id = kitap.ID})" class="btn btn-sm btn-primary">Düzenle</a>

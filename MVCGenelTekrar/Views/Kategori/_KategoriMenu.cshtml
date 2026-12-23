@@ -6,7 +6,7 @@
     <nav class="nav d-flex justify-content-between">
         @foreach (Kategoriler item in Model)
         {
-            <a class="p-2 link-secondary" href="#">@item.Isim</a>
+            <a class="p-2 link-secondary" href="@Url.Action("Kategori", "Anasayfa", new {id= item.ID})">@item.Isim</a>
         }
     </nav>
 </div>

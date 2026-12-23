@@ -1,0 +1,57 @@
+﻿@using MVCGenelTekrar.Models
+@model Kitaplar
+@{
+    ViewBag.Title = "Detay";
+    Layout = "~/Views/Shared/_LayoutPage1.cshtml";
+}
+
+<div class="row">
+    <div class="col-md-10">
+        <div class="card">
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-5">
+                        <img src="~/IcerikResimleri/@Model.KitapResmi" class="img-fluid" />
+                    </div>
+                    <div class="col-md-7">
+                        <h3 class="text-dark"><strong>@Model.KitapAdi</strong></h3>
+                        <div class="border-bottom pb-2 mb-3">
+                            <small class="text-secondary" style="margin-right:20px"> Yazar = @Model.Yazarlar.Isim @Model.Yazarlar.Soyisim</small>
+                            <small class="text-secondary"> Yayınevi =  @Model.YayinEvleri.Isim</small>
+                        </div>
+                        <div style="font-size:25pt;">
+                            <span class="text-success"><strong>@Model.IndirimliFiyat ₺</strong></span>
+                            <small style="text-decoration:line-through; margin-right:20px;" class="text-secondary">@Model.Fiyat ₺</small>
+                        </div>
+                        <div>
+                            @{ decimal kazanc = Convert.ToDecimal(Model.Fiyat - Model.IndirimliFiyat);}
+                            <span class="text-success">Kazancınız = @kazanc ₺</span>
+                        </div>
+                        <div class="mt-2 mb-2">
+                            <img src="~/IcerikResimleri/slider-butamy-3-1920x600.jpg" style="width:200px" />
+                            <img src="~/IcerikResimleri/GM hızlı teslimat.png" style="width:250px" />
+                        </div>
+                        <div class="mt-2 mb-2">
+                            @Model.Aciklama
+                        </div>
+                        <div class="d-grid">
+                            <a href="" class="btn btn-primary btn-lg"> <i class="fa-solid fa-cart-shopping"></i> Sepete Ekle </a>
+                        </div>
+                        <div class="alert alert-info mt-3">
+                            <i class="fa-solid fa-truck-fast"></i> Tahmini <strong> @DateTime.Now.AddDays(2).ToLongDateString() </strong> Tarihinde <strong>Kargoda</strong>
+                        </div>
+                        <div class="alert alert-info mt-1">
+                            1000 ₺ ve üzeri alışverişlerinizde kargo <strong>Bedava</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-2 ">
+        <a href="https://www.turhost.com/r/104820/hosting">
+            <img src="~/IcerikResimleri/160x600.gif" />
+        </a>
+    </div>
+</div>
+

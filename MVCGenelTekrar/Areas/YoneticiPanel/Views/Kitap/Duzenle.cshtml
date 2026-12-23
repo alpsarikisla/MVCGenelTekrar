@@ -30,6 +30,10 @@
             <div class="row">
                 <div class="col-md-6">
                     <div class="mt-3">
+                        <label>Kitap Adı</label>
+                        @Html.EditorFor(model => model.KitapAdi, new { htmlAttributes = new { @class = "form-control" } })
+                    </div>
+                    <div class="mt-3">
                         <label>Kategori</label>
                         @Html.DropDownList("KategoriID", null, htmlAttributes: new { @class = "form-select" })
                         @* Controllerdaki ViewBag.KategoriID ile  DropDownList("KategoriID" aynı olmak zorunda *@
@@ -78,6 +82,10 @@
                     <div class="mt-3">
                         <label>Kitap Satışta mı?</label>
                         @Html.EditorFor(model => model.Durum)
+                    </div>
+                    <div class="mt-3">
+                        <label>Kitap Öne Çıkarılsın mı?</label>
+                        @Html.EditorFor(model => model.OneCikar)
                     </div>
                     <div class="mt-3">
                         <button type="submit" class="btn btn-primary">Kitap Düzenle</button>

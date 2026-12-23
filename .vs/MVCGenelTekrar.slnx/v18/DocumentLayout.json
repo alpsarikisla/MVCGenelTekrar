@@ -1,12 +1,138 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Alp\\Documents\\GitHub\\MVCGenelTekrar\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BF7D7F35-D228-46EC-AB38-F8008BDF45F5}|MVCGenelTekrar\\MVCGenelTekrar.csproj|c:\\users\\alp\\documents\\github\\mvcgeneltekrar\\mvcgeneltekrar\\views\\shared\\_layoutpage1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF7D7F35-D228-46EC-AB38-F8008BDF45F5}|MVCGenelTekrar\\MVCGenelTekrar.csproj|solutionrelative:mvcgeneltekrar\\views\\shared\\_layoutpage1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF7D7F35-D228-46EC-AB38-F8008BDF45F5}|MVCGenelTekrar\\MVCGenelTekrar.csproj|c:\\users\\alp\\documents\\github\\mvcgeneltekrar\\mvcgeneltekrar\\views\\anasayfa\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF7D7F35-D228-46EC-AB38-F8008BDF45F5}|MVCGenelTekrar\\MVCGenelTekrar.csproj|solutionrelative:mvcgeneltekrar\\views\\anasayfa\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF7D7F35-D228-46EC-AB38-F8008BDF45F5}|MVCGenelTekrar\\MVCGenelTekrar.csproj|c:\\users\\alp\\documents\\github\\mvcgeneltekrar\\mvcgeneltekrar\\views\\anasayfa\\kategori.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF7D7F35-D228-46EC-AB38-F8008BDF45F5}|MVCGenelTekrar\\MVCGenelTekrar.csproj|solutionrelative:mvcgeneltekrar\\views\\anasayfa\\kategori.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF7D7F35-D228-46EC-AB38-F8008BDF45F5}|MVCGenelTekrar\\MVCGenelTekrar.csproj|c:\\users\\alp\\documents\\github\\mvcgeneltekrar\\mvcgeneltekrar\\controllers\\anasayfacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF7D7F35-D228-46EC-AB38-F8008BDF45F5}|MVCGenelTekrar\\MVCGenelTekrar.csproj|solutionrelative:mvcgeneltekrar\\controllers\\anasayfacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF7D7F35-D228-46EC-AB38-F8008BDF45F5}|MVCGenelTekrar\\MVCGenelTekrar.csproj|c:\\users\\alp\\documents\\github\\mvcgeneltekrar\\mvcgeneltekrar\\views\\kategori\\_kategorimenu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF7D7F35-D228-46EC-AB38-F8008BDF45F5}|MVCGenelTekrar\\MVCGenelTekrar.csproj|solutionrelative:mvcgeneltekrar\\views\\kategori\\_kategorimenu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF7D7F35-D228-46EC-AB38-F8008BDF45F5}|MVCGenelTekrar\\MVCGenelTekrar.csproj|c:\\users\\alp\\documents\\github\\mvcgeneltekrar\\mvcgeneltekrar\\controllers\\kategoricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF7D7F35-D228-46EC-AB38-F8008BDF45F5}|MVCGenelTekrar\\MVCGenelTekrar.csproj|solutionrelative:mvcgeneltekrar\\controllers\\kategoricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF7D7F35-D228-46EC-AB38-F8008BDF45F5}|MVCGenelTekrar\\MVCGenelTekrar.csproj|C:\\Users\\Alp\\Documents\\GitHub\\MVCGenelTekrar\\mvcgeneltekrar\\views\\kitap\\detay.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF7D7F35-D228-46EC-AB38-F8008BDF45F5}|MVCGenelTekrar\\MVCGenelTekrar.csproj|solutionrelative:mvcgeneltekrar\\views\\kitap\\detay.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_LayoutPage1.cshtml",
+              "DocumentMoniker": "C:\\Users\\Alp\\Documents\\GitHub\\MVCGenelTekrar\\MVCGenelTekrar\\Views\\Shared\\_LayoutPage1.cshtml",
+              "RelativeDocumentMoniker": "MVCGenelTekrar\\Views\\Shared\\_LayoutPage1.cshtml",
+              "ToolTip": "C:\\Users\\Alp\\Documents\\GitHub\\MVCGenelTekrar\\MVCGenelTekrar\\Views\\Shared\\_LayoutPage1.cshtml",
+              "RelativeToolTip": "MVCGenelTekrar\\Views\\Shared\\_LayoutPage1.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-23T17:50:26.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_KategoriMenu.cshtml",
+              "DocumentMoniker": "C:\\Users\\Alp\\Documents\\GitHub\\MVCGenelTekrar\\MVCGenelTekrar\\Views\\Kategori\\_KategoriMenu.cshtml",
+              "RelativeDocumentMoniker": "MVCGenelTekrar\\Views\\Kategori\\_KategoriMenu.cshtml",
+              "ToolTip": "C:\\Users\\Alp\\Documents\\GitHub\\MVCGenelTekrar\\MVCGenelTekrar\\Views\\Kategori\\_KategoriMenu.cshtml",
+              "RelativeToolTip": "MVCGenelTekrar\\Views\\Kategori\\_KategoriMenu.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-23T17:38:40.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Kategori.cshtml",
+              "DocumentMoniker": "C:\\Users\\Alp\\Documents\\GitHub\\MVCGenelTekrar\\MVCGenelTekrar\\Views\\Anasayfa\\Kategori.cshtml",
+              "RelativeDocumentMoniker": "MVCGenelTekrar\\Views\\Anasayfa\\Kategori.cshtml",
+              "ToolTip": "C:\\Users\\Alp\\Documents\\GitHub\\MVCGenelTekrar\\MVCGenelTekrar\\Views\\Anasayfa\\Kategori.cshtml",
+              "RelativeToolTip": "MVCGenelTekrar\\Views\\Anasayfa\\Kategori.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-23T17:35:11.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AnasayfaController.cs",
+              "DocumentMoniker": "C:\\Users\\Alp\\Documents\\GitHub\\MVCGenelTekrar\\MVCGenelTekrar\\Controllers\\AnasayfaController.cs",
+              "RelativeDocumentMoniker": "MVCGenelTekrar\\Controllers\\AnasayfaController.cs",
+              "ToolTip": "C:\\Users\\Alp\\Documents\\GitHub\\MVCGenelTekrar\\MVCGenelTekrar\\Controllers\\AnasayfaController.cs",
+              "RelativeToolTip": "MVCGenelTekrar\\Controllers\\AnasayfaController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T17:16:31.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "KategoriController.cs",
+              "DocumentMoniker": "C:\\Users\\Alp\\Documents\\GitHub\\MVCGenelTekrar\\MVCGenelTekrar\\Controllers\\KategoriController.cs",
+              "RelativeDocumentMoniker": "MVCGenelTekrar\\Controllers\\KategoriController.cs",
+              "ToolTip": "C:\\Users\\Alp\\Documents\\GitHub\\MVCGenelTekrar\\MVCGenelTekrar\\Controllers\\KategoriController.cs",
+              "RelativeToolTip": "MVCGenelTekrar\\Controllers\\KategoriController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T17:16:26.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Detay.cshtml",
+              "DocumentMoniker": "C:\\Users\\Alp\\Documents\\GitHub\\MVCGenelTekrar\\MVCGenelTekrar\\Views\\Kitap\\Detay.cshtml",
+              "RelativeDocumentMoniker": "MVCGenelTekrar\\Views\\Kitap\\Detay.cshtml",
+              "ToolTip": "C:\\Users\\Alp\\Documents\\GitHub\\MVCGenelTekrar\\MVCGenelTekrar\\Views\\Kitap\\Detay.cshtml",
+              "RelativeToolTip": "MVCGenelTekrar\\Views\\Kitap\\Detay.cshtml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-22T16:24:19.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Alp\\Documents\\GitHub\\MVCGenelTekrar\\MVCGenelTekrar\\Views\\Anasayfa\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCGenelTekrar\\Views\\Anasayfa\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Alp\\Documents\\GitHub\\MVCGenelTekrar\\MVCGenelTekrar\\Views\\Anasayfa\\Index.cshtml",
+              "RelativeToolTip": "MVCGenelTekrar\\Views\\Anasayfa\\Index.cshtml",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAwwFwAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-16T17:19:38.015Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

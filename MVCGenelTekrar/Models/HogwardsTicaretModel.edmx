@@ -4,14 +4,14 @@
   <edmx:Runtime>
     <!-- SSDL content -->
     <edmx:StorageModels>
-      <Schema Namespace="HogwardsTicaretDBModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+    <Schema Namespace="HogwardsTicaretDBModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
         <EntityType Name="Kategoriler">
           <Key>
             <PropertyRef Name="ID" />
           </Key>
           <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
           <Property Name="Isim" Type="nvarchar" MaxLength="50" />
-          <Property Name="Durum" Type="bit" />
+          <Property Name="Durum" Type="bit" Nullable="false" />
         </EntityType>
         <EntityType Name="Kitaplar">
           <Key>
@@ -28,7 +28,9 @@
           <Property Name="IndirimliFiyat" Type="decimal" Precision="18" Scale="2" />
           <Property Name="StokAdet" Type="int" />
           <Property Name="KitapResmi" Type="nvarchar" MaxLength="50" />
-          <Property Name="Durum" Type="bit" />
+          <Property Name="Durum" Type="bit" Nullable="false" />
+          <Property Name="KitapAdi" Type="nvarchar" MaxLength="50" />
+          <Property Name="OneCikar" Type="bit" Nullable="false" />
         </EntityType>
         <EntityType Name="Musteriler">
           <Key>
@@ -79,7 +81,7 @@
           <Property Name="MusteriID" Type="int" />
           <Property Name="Icerik" Type="nvarchar" MaxLength="2000" />
           <Property Name="Tarih" Type="date" />
-          <Property Name="OnayDurum" Type="bit" />
+          <Property Name="OnayDurum" Type="bit" Nullable="false" />
         </EntityType>
         <Association Name="FK__Kitaplar__Katego__52593CB8">
           <End Role="Kategoriler" Type="Self.Kategoriler" Multiplicity="0..1" />
@@ -170,8 +172,7 @@
             <End Role="Yorumlar" EntitySet="Yorumlar" />
           </AssociationSet>
         </EntityContainer>
-      </Schema>
-    </edmx:StorageModels>
+      </Schema></edmx:StorageModels>
     <!-- CSDL content -->
     <edmx:ConceptualModels>
       <Schema Namespace="HogwardsTicaretDBModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
@@ -181,7 +182,7 @@
           </Key>
           <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
           <Property Name="Isim" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-          <Property Name="Durum" Type="Boolean" />
+          <Property Name="Durum" Type="Boolean" Nullable="false" />
           <NavigationProperty Name="Kitaplar" Relationship="Self.FK__Kitaplar__Katego__52593CB8" FromRole="Kategoriler" ToRole="Kitaplar" />
         </EntityType>
         <EntityType Name="Kitaplar">
@@ -199,11 +200,13 @@
           <Property Name="IndirimliFiyat" Type="Decimal" Precision="18" Scale="2" />
           <Property Name="StokAdet" Type="Int32" />
           <Property Name="KitapResmi" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-          <Property Name="Durum" Type="Boolean" />
+          <Property Name="Durum" Type="Boolean" Nullable="false" />
           <NavigationProperty Name="Kategoriler" Relationship="Self.FK__Kitaplar__Katego__52593CB8" FromRole="Kitaplar" ToRole="Kategoriler" />
           <NavigationProperty Name="YayinEvleri" Relationship="Self.FK__Kitaplar__YayinE__5441852A" FromRole="Kitaplar" ToRole="YayinEvleri" />
           <NavigationProperty Name="Yazarlar" Relationship="Self.FK__Kitaplar__YazarI__534D60F1" FromRole="Kitaplar" ToRole="Yazarlar" />
           <NavigationProperty Name="Yorumlar" Relationship="Self.FK__Yorumlar__KitapI__59063A47" FromRole="Kitaplar" ToRole="Yorumlar" />
+          <Property Name="KitapAdi" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="OneCikar" Type="Boolean" Nullable="false" />
         </EntityType>
         <EntityType Name="Musteriler">
           <Key>
@@ -257,7 +260,7 @@
           <Property Name="MusteriID" Type="Int32" />
           <Property Name="Icerik" Type="String" MaxLength="2000" FixedLength="false" Unicode="true" />
           <Property Name="Tarih" Type="DateTime" Precision="0" />
-          <Property Name="OnayDurum" Type="Boolean" />
+          <Property Name="OnayDurum" Type="Boolean" Nullable="false" />
           <NavigationProperty Name="Kitaplar" Relationship="Self.FK__Yorumlar__KitapI__59063A47" FromRole="Yorumlar" ToRole="Kitaplar" />
           <NavigationProperty Name="Musteriler" Relationship="Self.FK__Yorumlar__Muster__59FA5E80" FromRole="Yorumlar" ToRole="Musteriler" />
         </EntityType>
@@ -368,6 +371,8 @@
           <EntitySetMapping Name="Kitaplar">
             <EntityTypeMapping TypeName="HogwardsTicaretDBModel.Kitaplar">
               <MappingFragment StoreEntitySet="Kitaplar">
+                <ScalarProperty Name="OneCikar" ColumnName="OneCikar" />
+                <ScalarProperty Name="KitapAdi" ColumnName="KitapAdi" />
                 <ScalarProperty Name="ID" ColumnName="ID" />
                 <ScalarProperty Name="KategoriID" ColumnName="KategoriID" />
                 <ScalarProperty Name="YazarID" ColumnName="YazarID" />
